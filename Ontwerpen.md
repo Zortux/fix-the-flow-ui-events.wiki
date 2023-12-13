@@ -1,0 +1,1 @@
+Ik heb geen schets gebruikt omdat ik alleen de event listener heb toegevoegd aan de javascript.
