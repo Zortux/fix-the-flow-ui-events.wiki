@@ -1,0 +1,1 @@
+Ik heb maar 1 commit gedaan voor mijn ui event code, omdat alles best makkelijk ging had ik geen problemen, elke eventlistener was bijna hetzelfde ik heb alleen de soort ui event veranderd en wat de button doet.
